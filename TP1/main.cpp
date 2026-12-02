@@ -2,6 +2,8 @@
 #include <iostream>
 #include "Date.h"
 #include "Book.h"
+#include "Lect.h"
+#include "Empr.h"
 int main() {
 Date d1(2003, 12, 6);
 std::cout << "d1: " << d1.year() << "/" << d1.mois() << "/" << d1.day() << std::endl; 
@@ -25,5 +27,10 @@ Lect l3("A6CC","Minsk","Aniesta");
 Lect l4("A88","Gaho","Vasko");
 Lect l5("B6CC","Witle","Smithen");
 std::cout  << "l1;"  << l1.Id()  << "::"  << l1.nom()  << l1.pnom()  << std::endl;
+
+Empr e1("978-0451524935", 3006, "AA9");
+Empr e2("978-0156012195", 2207, "B6CC");
+std::cout  << "e1 emprunt"  << e1.ISBN()  << "le"  << e1.dateE() << "par" << e1.ID()  << std::endl;
+std::cout  << "e2 emprunt"  << e2.ISBN()  << "le"  << e2.dateE() << "par" << e2.ID()  << std::endl;
 return 0; 
 };
