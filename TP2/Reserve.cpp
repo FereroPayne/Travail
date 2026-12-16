@@ -23,3 +23,12 @@ return idcli_;
 double Reserve::montan(){
      return montan_;
 }
+
+int Reserve::setNuits(int newNbreNuits){
+   nbreNuits_= newNbreNuits;
+}
+double Reserve::total(double prixparnuit, double total){ 
+    std::cin >> total; 
+     total= nbreNuits_ * prixparnuit;
+     return total;
+}
