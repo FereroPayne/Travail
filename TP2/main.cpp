@@ -32,6 +32,11 @@ int main(){
 
    ch1.setPrix(200);
    std::cout << "ch1 mis à jour:" << ch1.num() << "est" << ch1.type() << "et coûte " << ch1.prixlanuit() << "euros" << std::endl; 
-
+   Reserve r1(d1, 3, h.id(), std::to_string(ch1.num()), c1.Id(), ch1.prixlanuit());
+   Reserve r2(d2, 10, h.id(), std::to_string(ch4.num()), c3.Id(), ch4.prixlanuit());
+   
+   r1.setNuits(2);
+   r2.setNuits(11); 
+   r2.total(ch4.prixlanuit(),11);
  return 0;  
 }
