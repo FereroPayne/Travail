@@ -20,5 +20,8 @@ std::string idHot();
 std::string idch();
 std::string idcli();
 double montan();
+
+int setNuits(int newNbreNuits);
+double total(double prixparnuit, double total);
 };
 #endif
