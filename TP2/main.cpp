@@ -5,6 +5,9 @@
 #include "Reserve.h"
 #include <iostream>
 int main(){
+   Hotel h("OCEAN11", "Dellan Hotel", "Las Vegas"); 
+   std::cout << h.nom() << "de ID" << h.id() << "a" << h.ville() << std::endl;
+
    Date d1(2026, 12, 29); 
    Date d2(2026, 11, 10);
    std::cout << "d1: " << d1.year() << "/" << d1.mois() << "/" << d1.day() << std::endl; 
